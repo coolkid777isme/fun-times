@@ -1,0 +1,37 @@
+/* Games Specific Styles */
+
+/* Flappy Bird */
+.flappy-bird-container {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #87CEEB, #E0F6FF);
+}
+
+/* Minecraft */
+.minecraft-container {
+    width: 100%;
+    height: 100%;
+}
+
+/* BitLife */
+.bitlife-container {
+    width: 100%;
+    height: 100%;
+    background: #1a1a1a;
+    color: white;
+    overflow-y: auto;
+}
+
+/* Core Ball */
+.coreball-container {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+/* CirclO */
+.circlO-container {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Time - Game Collection</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/menu.css">
+</head>
+<body>
+    <div id="menuContainer" class="menu-container">
+        <div class="menu-content">
+            <h1 class="menu-title">🎮 Fun Times</h1>
+            <p class="menu-subtitle">Choose a game to play</p>
+            
+            <div class="games-grid">
+                <div class="game-card" onclick="startGame('flappy-bird')">
+                    <div class="game-icon">🐦</div>
+                    <h2>Flappy Bird</h2>
+                    <p>Tap to fly and avoid pipes!</p>
+                </div>
+                
+                <div class="game-card" onclick="startGame('minecraft')">
+                    <div class="game-icon">⛏️</div>
+                    <h2>Minecraft-like</h2>
+                    <p>Build and destroy blocks!</p>
+                </div>
+                
+                <div class="game-card" onclick="startGame('bitlife')">
+                    <div class="game-icon">👤</div>
+                    <h2>BitLife</h2>
+                    <p>Live a second life!</p>
+                </div>
+                
+                <div class="game-card" onclick="startGame('core-ball')">
+                    <div class="game-icon">⚽</div>
+                    <h2>Core Ball</h2>
+                    <p>Roll the ball to victory!</p>
+                </div>
+                
+                <div class="game-card" onclick="startGame('circlO')">
+                    <div class="game-icon">⭕</div>
+                    <h2>CirclO</h2>
+                    <p>Master the circles!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="gameContainer" class="game-container" style="display: none;">
+        <div class="game-header">
+            <button class="back-button" onclick="backToMenu()">← Back to Menu</button>
+            <h2 id="gameTitle"></h2>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/flappy-bird.js"></script>
+    <script src="js/minecraft.js"></script>
+    <script src="js/bitlife.js"></script>
+    <script src="js/core-ball.js"></script>
+    <script src="js/circlO.js"></script>
+</body>
+</html>
